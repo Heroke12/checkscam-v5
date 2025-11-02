@@ -1,0 +1,1 @@
+s:206:"<script type="text/javascript">function formatCurrency(input){let value=input.value.replace(/./g,'');value=parseInt(value,10);if(!isNaN(value)){value=value.toLocaleString('en');input.value=value;}}</script>";
